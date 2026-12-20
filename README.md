@@ -5,13 +5,13 @@
 <div align="center">
 
 # Hi, I'm Abhay Pratap Singh! 👨‍💻
-### Majoring in Usability Engineering at Hochschule Rhein-Waal, Germany 🇩🇪
-### BCA Graduate | AI Researcher
+### MSc Usability Engineering student at Hochschule Rhein-Waal, Germany 🇩🇪
+### BCA Graduate | UX Research & LLM Tools | Open to Werkstudent roles
 
 </div>
 
 <p align="center">
-  <em>Solving real-world problems with Hybrid AI Architectures and Full Stack Development.</em>
+  <em>Making technology easier to use, with user research, LLM tools and full-stack development.</em>
 </p>
 
 ---
@@ -28,12 +28,26 @@ I recently developed **Sentinel**, a privacy-first smart router that bridges the
 
 ---
 
+### 🧭 **Research Project: ClearPath**
+**Can an LLM make complex government web pages understandable for readers with limited German?**  
+ClearPath is an LLM-based reading layer that rewrites German government pages into plain language (CEFR B1) while keeping every deadline, fee, document and link. Built and evaluated with Matias Musha and Shilton Soi at Hochschule Rhein-Waal (summer semester 2026).
+
+- **The Tech:** React, TypeScript, Node/Express, Vercel AI SDK (Anthropic, OpenAI or Google models).
+- **The Study:** Counterbalanced within-subject usability pilot (ISO 9241-11) with 10 readers on 4 real Berlin service pages.
+- **The Result:** 25% less time on task (p = .037), higher perceived ease (p = .014) and answer confidence (p = .004); comprehension rose 8 points but was not significant at n = 10.
+- **My Role:** Sensitivity analyses; discussion, limitations and conclusion; study appendices.
+
+*The code is private to the project team.*
+
+---
+
 ### 👨‍💻 About Me
-- 🔭 I’m currently exploring **Hybrid AI Architectures & Large Language Models**.
+- 🔭 I’m currently exploring **LLM-powered accessibility and plain-language tools**.
 - 🌱 I’m currently learning **Advanced System Design**.
 - 📍 **Current Location:** Kamp-Lintfort, Germany.
+- 💼 **Open to Werkstudent (working student) roles** in UX research, usability engineering and AI products.
 - ⚡ Fun fact: I love pondering over how this universe works (and how to optimize code).
-- 💬 Ask me about: **Python, GenAI, FastAPI, and Fintech Security.**
+- 💬 Ask me about: **Usability testing, Python, GenAI, FastAPI, and Fintech Security.**
 
 <br/>  
 
